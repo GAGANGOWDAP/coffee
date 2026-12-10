@@ -31,7 +31,7 @@ function generate404Plugin() {
 }
 
 export default defineConfig({
-  base: '/coffee-cabs/',
+  base: '/coffee/',
   plugins: [
     figmaAssetResolver(),
     generate404Plugin(),
