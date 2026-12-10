@@ -76,7 +76,7 @@ export default function TravelIndexPage() {
       <SEO
         title="100 Karnataka Travel Destinations & Outstation Cabs"
         description="Explore 100 curated Karnataka travel destinations from Bengaluru. Filter by region, distance, and categories. Rent Toyota Innova Crysta & Force Urbania cabs."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/travel"
+        canonicalUrl="https://gagangowdap.github.io/coffee/travel"
         schemaJson={getTravelIndexSchema()}
       />
       {/* HEADER HERO */}

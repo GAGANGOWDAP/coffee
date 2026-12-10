@@ -127,7 +127,7 @@ export default function HomePage() {
       <SEO
         title="Coffee Cabs | Luxury Outstation Cabs, Force Urbania & Tempo Traveller in Bengaluru"
         description="Bengaluru's premier chauffeur-driven travel service. Book Innova Crysta, Force Urbania, Luxury Tempo Travellers & Mini Buses for outstation trips, airport transfers & corporate travel."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/"
+        canonicalUrl="https://gagangowdap.github.io/coffee/"
         schemaJson={getHomePageSchema()}
       />
 

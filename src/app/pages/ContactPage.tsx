@@ -66,7 +66,7 @@ export default function ContactPage() {
       <SEO
         title="Get in Touch | Contact Coffee Cabs"
         description="Have a question or need assistance? Reach out to Coffee Cabs. Call +91 76767 26209 or email info@coffeecabs.in."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/contact"
+        canonicalUrl="https://gagangowdap.github.io/coffee/contact"
         schemaJson={getContactPageSchema()}
       />
 

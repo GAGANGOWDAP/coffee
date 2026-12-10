@@ -32,7 +32,7 @@ export default function PricingPage() {
       <SEO
         title="Tariff & Outstation Cab Pricing | Coffee Cabs"
         description="Official per-km pricing, driver allowance, minimum billing distance, and transparent outstation cab rules for Coffee Cabs."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/pricing"
+        canonicalUrl="https://gagangowdap.github.io/coffee/pricing"
         schemaJson={getPricingPageSchema()}
       />
       {/* Header */}

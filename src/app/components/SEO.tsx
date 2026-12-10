@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-export const SITE_BASE_URL = "https://gagangowdap.github.io/coffee-cabs";
+export const SITE_BASE_URL = "https://gagangowdap.github.io/coffee";
 
 interface SEOProps {
   title: string;

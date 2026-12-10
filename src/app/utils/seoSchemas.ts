@@ -3,7 +3,7 @@
  * Standardized schema.org compliant schemas matching actual visible page content.
  */
 
-export const SITE_URL = "https://gagangowdap.github.io/coffee-cabs";
+export const SITE_URL = "https://gagangowdap.github.io/coffee";
 export const BRAND_NAME = "Coffee Cabs";
 export const BRAND_LOGO = `${SITE_URL}/images/logo.png`;
 export const BRAND_IMAGE = `${SITE_URL}/images/hero.png`;

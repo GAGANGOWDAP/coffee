@@ -24,7 +24,7 @@ export default function RoutesIndexPage() {
       <SEO
         title="Bengaluru Outstation Taxi Routes & Cabs"
         description="Book outstation cabs from Bengaluru to Mysuru, Coorg, Chikkamagaluru, Hampi, Udupi, Gokarna, Mangaluru, Ooty & Goa. One-way & round trip."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/routes"
+        canonicalUrl="https://gagangowdap.github.io/coffee/routes"
         schemaJson={getRoutesIndexSchema()}
       />
       {/* HEADER HERO */}

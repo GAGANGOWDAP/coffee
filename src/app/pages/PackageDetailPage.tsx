@@ -75,25 +75,25 @@ export default function PackageDetailPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://gagangowdap.github.io/coffee-cabs/",
+        item: "https://gagangowdap.github.io/coffee/",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Travel",
-        item: "https://gagangowdap.github.io/coffee-cabs/travel",
+        item: "https://gagangowdap.github.io/coffee/travel",
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "Packages",
-        item: "https://gagangowdap.github.io/coffee-cabs/travel/packages",
+        item: "https://gagangowdap.github.io/coffee/travel/packages",
       },
       {
         "@type": "ListItem",
         position: 4,
         name: pkg.title,
-        item: `https://gagangowdap.github.io/coffee-cabs/travel/packages/${pkg.slug}`,
+        item: `https://gagangowdap.github.io/coffee/travel/packages/${pkg.slug}`,
       },
     ],
   };
@@ -103,7 +103,7 @@ export default function PackageDetailPage() {
       <SEO
         title={`${pkg.title} (${pkg.duration}) Tour Package`}
         description={`Book ${pkg.title}. Route: ${pkg.route}. Duration: ${pkg.duration}. Rent Toyota Innova Crysta, Force Urbania or Tempo Traveller with Coffee Cabs.`}
-        canonicalUrl={`https://gagangowdap.github.io/coffee-cabs/travel/packages/${pkg.slug}`}
+        canonicalUrl={`https://gagangowdap.github.io/coffee/travel/packages/${pkg.slug}`}
         schemaJson={[getPackageDetailSchema(pkg), breadcrumbSchema]}
       />
 

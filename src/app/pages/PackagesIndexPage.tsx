@@ -148,7 +148,7 @@ export default function PackagesIndexPage() {
       <SEO
         title="Outstation Tour Packages from Bengaluru"
         description="Explore custom outstation tour packages from Bengaluru. Heritage, Hill stations, Waterfalls, Wildlife & Coastal tours with private chauffeur vehicles."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/travel/packages"
+        canonicalUrl="https://gagangowdap.github.io/coffee/travel/packages"
         schemaJson={getPackagesIndexSchema()}
       />
 

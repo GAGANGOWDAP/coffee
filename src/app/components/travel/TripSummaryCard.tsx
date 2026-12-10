@@ -59,14 +59,14 @@ export default function TripSummaryCard({
       `• Passengers: ${passengers}\n` +
       `• Vehicle: ${selectedVehicle?.name || "Chauffeur Cab"}\n` +
       `• Fare: Owner-approved fare available on enquiry\n` +
-      `Book at: https://gagangowdap.github.io/coffee-cabs/booking`;
+      `Book at: https://gagangowdap.github.io/coffee/booking`;
 
     if (typeof navigator !== "undefined" && navigator.share) {
       try {
         await navigator.share({
           title: "Coffee Cabs Trip Summary",
           text: summaryText,
-          url: "https://gagangowdap.github.io/coffee-cabs/booking",
+          url: "https://gagangowdap.github.io/coffee/booking",
         });
         return;
       } catch (e) {

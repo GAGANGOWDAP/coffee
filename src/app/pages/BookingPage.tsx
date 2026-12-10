@@ -11,7 +11,7 @@ export default function BookingPage() {
       <SEO
         title="Plan Your Journey | Vehicle Booking & Enquiry | Coffee Cabs"
         description="Book your outstation cab, Toyota Innova Crysta, Force Urbania or Tempo Traveller with Coffee Cabs. Phone: +91 76767 26209."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/booking"
+        canonicalUrl="https://gagangowdap.github.io/coffee/booking"
         schemaJson={getBookingPageSchema()}
       />
 

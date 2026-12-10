@@ -33,7 +33,7 @@ export default function VehicleDetailPage() {
         <SEO
           title="Vehicle Not Found | Coffee Cabs"
           description="The requested vehicle could not be found."
-          canonicalUrl="https://gagangowdap.github.io/coffee-cabs/fleet"
+          canonicalUrl="https://gagangowdap.github.io/coffee/fleet"
         />
         <div className="max-w-md mx-auto py-16 bg-[#FFFDF7] rounded-3xl border border-[#DCC7AA] p-8 shadow-sm">
           <HelpCircle size={48} className="mx-auto text-[#6F4E37] mb-4" />
@@ -65,7 +65,7 @@ export default function VehicleDetailPage() {
       <SEO
         title={`${vehicle.name} (${vehicle.seatingCapacity}) Rental & Outstation Cabs`}
         description={`Rent ${vehicle.name}. Seating capacity: ${vehicle.seatingCapacity}. Luggage: ${vehicle.luggageCapacity}. Outstation rate: ${vehicle.perKmRate}. Professional chauffeurs with Coffee Cabs.`}
-        canonicalUrl={`https://gagangowdap.github.io/coffee-cabs/fleet/${vehicle.slug}`}
+        canonicalUrl={`https://gagangowdap.github.io/coffee/fleet/${vehicle.slug}`}
         ogImage={vehicle.image}
         schemaJson={getVehicleDetailSchema(vehicle)}
       />

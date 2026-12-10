@@ -60,9 +60,9 @@ export default function RouteDetailPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gagangowdap.github.io/coffee-cabs/" },
-      { "@type": "ListItem", "position": 2, "name": "Routes", "item": "https://gagangowdap.github.io/coffee-cabs/routes" },
-      { "@type": "ListItem", "position": 3, "name": route.title, "item": `https://gagangowdap.github.io/coffee-cabs/routes/${route.slug}` }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gagangowdap.github.io/coffee/" },
+      { "@type": "ListItem", "position": 2, "name": "Routes", "item": "https://gagangowdap.github.io/coffee/routes" },
+      { "@type": "ListItem", "position": 3, "name": route.title, "item": `https://gagangowdap.github.io/coffee/routes/${route.slug}` }
     ]
   };
 
@@ -71,7 +71,7 @@ export default function RouteDetailPage() {
       <SEO
         title={`${route.title} | Outstation Cab Booking`}
         description={`Book ${route.title}. Distance: ${route.approximateDistance}. Drive time: ${route.approximateDriveTime}. Toyota Innova Crysta & Force Urbania cabs with Coffee Cabs.`}
-        canonicalUrl={`https://gagangowdap.github.io/coffee-cabs/routes/${route.slug}`}
+        canonicalUrl={`https://gagangowdap.github.io/coffee/routes/${route.slug}`}
         schemaJson={[getRouteDetailSchema(route), breadcrumbSchema]}
       />
       {/* ROUTE HERO */}

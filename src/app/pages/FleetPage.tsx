@@ -44,7 +44,7 @@ export default function FleetPage() {
       <SEO
         title="Fleet | Toyota Innova Crysta, Force Urbania & Tempo Traveller"
         description="Explore the Coffee Cabs commercial fleet. Toyota Innova Crysta, Force Urbania 12-seater, 17-seater & Tempo Travellers with professional chauffeurs."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/fleet"
+        canonicalUrl="https://gagangowdap.github.io/coffee/fleet"
         schemaJson={getFleetIndexSchema()}
       />
       {/* ── A. PREMIUM HERO SECTION ── */}

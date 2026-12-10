@@ -8,7 +8,7 @@ export default function NotFoundPage() {
       <SEO
         title="404 — Page Not Found | Coffee Cabs"
         description="The requested page could not be found. Explore 100 Karnataka destinations, outstation tour packages, and luxury fleet with Coffee Cabs."
-        canonicalUrl="https://gagangowdap.github.io/coffee-cabs/404"
+        canonicalUrl="https://gagangowdap.github.io/coffee/404"
         robots="noindex, follow"
       />
       <div className="max-w-xl mx-auto text-center bg-[#FFFDF7] p-8 sm:p-12 rounded-3xl border border-[#DCC7AA] shadow-md space-y-6">

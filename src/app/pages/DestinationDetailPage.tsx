@@ -111,7 +111,7 @@ export default function DestinationDetailPage() {
           destination.meta_description ||
           `Explore ${destination.name} (${destination.district}, ${destination.region}). Distance: ${destination.approximateDistanceFromBengaluru} from Bengaluru. Book Toyota Innova Crysta & Force Urbania cabs.`
         }
-        canonicalUrl={destination.canonical_url || `https://gagangowdap.github.io/coffee-cabs/travel/destinations/${destination.slug}`}
+        canonicalUrl={destination.canonical_url || `https://gagangowdap.github.io/coffee/travel/destinations/${destination.slug}`}
         ogImage={destination.heroImage}
         ogType="article"
         schemaJson={getDestinationDetailSchema(destination)}
