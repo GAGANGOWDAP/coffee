@@ -80,18 +80,32 @@ export default function TravelIndexPage() {
         schemaJson={getTravelIndexSchema()}
       />
       {/* HEADER HERO */}
-      <section className="bg-[#F5E6CA] border-b border-[#DCC7AA] min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#6F4E37] bg-[#FFFDF7] px-4 py-1.5 rounded-full border border-[#DCC7AA] mb-5 shadow-xs">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 overflow-hidden">
+        <img
+          src={`${import.meta.env.BASE_URL}images/travel-hero.jpg`}
+          alt="Lush green Western Ghats hills of Karnataka"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(180deg, rgba(61,48,43,0.75) 0%, rgba(61,48,43,0.65) 50%, rgba(61,48,43,0.85) 100%)",
+          }}
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-[#3D302B] bg-[#D8A92E] px-4 py-1.5 rounded-full mb-5 shadow-xs">
             <Compass size={15} />
             <span>KARNATAKA TRAVEL GUIDE</span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-[44px] xl:text-5xl font-extrabold text-[#4B3832] tracking-tight mb-4 max-w-4xl mx-auto leading-tight sm:leading-snug">
+          <h1 className="text-3xl sm:text-4xl lg:text-[44px] xl:text-5xl font-extrabold text-[#FFFDF7] tracking-tight mb-4 max-w-4xl mx-auto leading-tight sm:leading-snug">
             Explore Karnataka from Bengaluru
           </h1>
 
-          <p className="text-[#6F4E37] text-sm sm:text-base max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-medium">
+          <p className="text-[#FFFDF7] text-sm sm:text-base max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-medium">
             Discover 100 curated destinations across Karnataka — from heritage towns and hill stations to waterfalls, wildlife sanctuaries, and coastal escapes.
           </p>
 

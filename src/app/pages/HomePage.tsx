@@ -132,27 +132,21 @@ export default function HomePage() {
       />
 
       {/* ── 1. HERO + PLAN YOUR JOURNEY ── */}
-      <section className="relative bg-[#FFFDF7] text-[#4B3832] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#DCC7AA]">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#4B3832]">
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-          <picture>
-            <source
-              srcSet={`${import.meta.env.BASE_URL}images/hero.jpg`}
-              type="image/jpeg"
-            />
-            <img
-              src={`${import.meta.env.BASE_URL}images/hero.jpg`}
-              alt="Coffee Cabs Luxury Fleet"
-              fetchPriority="high"
-              loading="eager"
-              decoding="async"
-              className="w-full h-full object-cover object-[center_30%] opacity-20"
-            />
-          </picture>
+          <img
+            src={`${import.meta.env.BASE_URL}images/packages/western-ghats-1.png`}
+            alt="Winding highway through the misty green Western Ghats of Karnataka"
+            {...({ fetchpriority: "high" } as React.ImgHTMLAttributes<HTMLImageElement>)}
+            loading="eager"
+            decoding="async"
+            className="w-full h-full object-cover object-center"
+          />
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(255,253,247,0.92) 0%, rgba(255,253,247,0.78) 50%, rgba(255,253,247,0.98) 100%)",
+                "linear-gradient(90deg, rgba(61,48,43,0.92) 0%, rgba(61,48,43,0.78) 50%, rgba(75,56,50,0.62) 100%)",
             }}
           />
         </div>
@@ -161,18 +155,18 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
             <div className="lg:col-span-5 flex flex-col justify-center text-left space-y-4">
               <div className="gsap-hero-eyebrow inline-flex items-center">
-                <span className="text-xs uppercase tracking-[0.2em] font-extrabold text-[#6F4E37]">
+                <span className="text-xs uppercase tracking-[0.2em] font-extrabold text-[#D8A92E]">
                   PREMIUM TRAVEL • BENGALURU &amp; BEYOND
                 </span>
               </div>
 
-              <h1 className="gsap-hero-headline text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.12] text-[#4B3832]">
+              <h1 className="gsap-hero-headline text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.12] text-[#FFFDF7]">
                 RIDE TO RELAX.
                 <br />
                 <span>WE DO THE REST.</span>
               </h1>
 
-              <p className="gsap-hero-desc text-xs sm:text-sm text-[#6F4E37] font-medium leading-relaxed max-w-lg">
+              <p className="gsap-hero-desc text-xs sm:text-sm text-[#F5E6CA]/90 font-medium leading-relaxed max-w-lg">
                 Bengaluru&apos;s premier car and traveller service for airport
                 transfers, corporate travel, outstation journeys and group
                 transportation.
@@ -181,7 +175,7 @@ export default function HomePage() {
               <div className="gsap-hero-cta flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
                 <Link
                   to="/booking"
-                  className="px-6 py-3.5 bg-[#6F4E37] text-[#FFFDF7] text-xs uppercase tracking-wider font-bold rounded-full hover:bg-[#4B3832] transition-all duration-300 text-center shadow-md flex items-center justify-center gap-2 group min-h-[46px]"
+                  className="px-6 py-3.5 bg-[#D8A92E] text-[#3D302B] text-xs uppercase tracking-wider font-extrabold rounded-full hover:bg-[#c49722] transition-all duration-300 text-center shadow-md flex items-center justify-center gap-2 group min-h-[46px]"
                 >
                   BOOK YOUR RIDE{" "}
                   <ArrowRight
@@ -191,7 +185,7 @@ export default function HomePage() {
                 </Link>
                 <Link
                   to="/fleet"
-                  className="px-6 py-3.5 bg-transparent border border-[#6F4E37] text-[#6F4E37] hover:bg-[#F5E6CA] hover:text-[#4B3832] text-xs uppercase tracking-wider font-bold rounded-full transition-all duration-300 text-center flex items-center justify-center gap-2 group min-h-[46px]"
+                  className="px-6 py-3.5 bg-transparent border border-[#F5E6CA]/50 text-[#FFFDF7] hover:bg-[#FFFDF7]/10 text-xs uppercase tracking-wider font-bold rounded-full transition-all duration-300 text-center flex items-center justify-center gap-2 group min-h-[46px]"
                 >
                   EXPLORE OUR FLEET{" "}
                   <ArrowRight
