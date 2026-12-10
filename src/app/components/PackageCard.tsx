@@ -40,7 +40,7 @@ export default function PackageCard({ pkg }: PackageCardProps) {
 
         {/* Top Category Badge */}
         <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
-          <span className="text-[10px] font-extrabold uppercase tracking-wider bg-[#3D302B]/80 backdrop-blur-sm text-[#F5E6CA] px-3 py-1 rounded-full border border-[#F5E6CA]/20">
+          <span className="text-[10px] font-extrabold uppercase tracking-wider bg-[#3D302B]/90 text-[#F5E6CA] px-3 py-1 rounded-full border border-[#F5E6CA]/20">
             {pkg.category}
           </span>
           <span className="text-[10px] font-bold bg-[#D8A92E] text-[#3D302B] px-2.5 py-1 rounded-full">
@@ -70,7 +70,7 @@ export default function PackageCard({ pkg }: PackageCardProps) {
             </Link>
             <Link
               to={`/travel/packages/${pkg.slug}`}
-              className="flex-1 text-center bg-[#FFFDF7]/15 hover:bg-[#FFFDF7]/25 backdrop-blur-sm border border-[#FFFDF7]/40 text-[#FFFDF7] text-[11px] font-bold uppercase tracking-wider py-2.5 px-3 rounded-xl transition-colors flex items-center justify-center gap-1"
+              className="flex-1 text-center bg-[#3D302B]/80 hover:bg-[#3D302B]/95 border border-[#FFFDF7]/40 text-[#FFFDF7] text-[11px] font-bold uppercase tracking-wider py-2.5 px-3 rounded-xl transition-colors flex items-center justify-center gap-1"
             >
               <span>MORE INFO</span>
               <ArrowRight size={13} />

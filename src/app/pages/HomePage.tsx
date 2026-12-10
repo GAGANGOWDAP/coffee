@@ -369,7 +369,7 @@ export default function HomePage() {
                         }}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
-                      <div className="absolute top-3 right-3 bg-[#FFFDF7]/90 backdrop-blur-md text-[#6F4E37] border border-[#DCC7AA] text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm">
+                      <div className="absolute top-3 right-3 bg-[#FFFDF7]/95 text-[#6F4E37] border border-[#DCC7AA] text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm">
                         {d.approximateDistanceFromBengaluru}
                       </div>
                     </div>

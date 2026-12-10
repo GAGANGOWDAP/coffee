@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { Compass, Filter } from "lucide-react";
 import { DESTINATIONS } from "../data/destinations";
 import DestinationCard from "../components/DestinationCard";
@@ -11,6 +11,11 @@ export default function TravelIndexPage() {
   const [selectedRegion, setSelectedRegion] = useState<string>("All");
   const [selectedDistance, setSelectedDistance] = useState<string>("All");
   const [onlyFeatured, setOnlyFeatured] = useState<boolean>(false);
+  const [visibleCount, setVisibleCount] = useState<number>(24);
+
+  useEffect(() => {
+    setVisibleCount(24);
+  }, [selectedCategory, selectedRegion, selectedDistance, onlyFeatured]);
 
   const categories = [
     "All",
@@ -223,11 +228,25 @@ export default function TravelIndexPage() {
 
         {/* DESTINATION CARDS GRID */}
         {filteredDestinations.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filteredDestinations.map((destination) => (
-              <DestinationCard key={destination.id} destination={destination} />
-            ))}
-          </div>
+          <>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {filteredDestinations.slice(0, visibleCount).map((destination) => (
+                <DestinationCard key={destination.id} destination={destination} />
+              ))}
+            </div>
+
+            {visibleCount < filteredDestinations.length && (
+              <div className="mt-10 text-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleCount((prev) => prev + 24)}
+                  className="inline-flex items-center justify-center px-8 py-3.5 bg-[#6F4E37] hover:bg-[#4B3832] text-[#FFFDF7] text-xs font-extrabold uppercase tracking-wider rounded-full transition-colors shadow-sm min-h-[46px]"
+                >
+                  Load More Destinations ({filteredDestinations.length - visibleCount} remaining)
+                </button>
+              </div>
+            )}
+          </>
         ) : (
           <div className="text-center py-16 bg-[#FFFDF7] rounded-3xl border border-[#DCC7AA]">
             <h3 className="text-lg font-bold text-[#4B3832] mb-2">No Destinations Found</h3>
