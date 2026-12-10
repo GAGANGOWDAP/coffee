@@ -146,8 +146,8 @@ export default function PackagesIndexPage() {
   return (
     <div className="pt-20 bg-[#F5EBDD] text-[#4B3832] min-h-screen overflow-x-hidden">
       <SEO
-        title="Outstation Tour Packages from Bengaluru"
-        description="Explore custom outstation tour packages from Bengaluru. Heritage, Hill stations, Waterfalls, Wildlife & Coastal tours with private chauffeur vehicles."
+        title="Karnataka Tour Packages from Bangalore | Weekend & Family Trips | Coffee Cabs"
+        description="Book Karnataka tour packages from Bangalore with Coffee Cabs. Explore Bangalore weekend trip packages and family trip packages from Bangalore with private chauffeurs."
         canonicalUrl="https://gagangowdap.github.io/coffee/travel/packages"
         schemaJson={getPackagesIndexSchema()}
       />

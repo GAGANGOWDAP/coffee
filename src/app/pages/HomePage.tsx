@@ -125,8 +125,8 @@ export default function HomePage() {
   return (
     <div ref={homeRef} className="bg-[#FFFDF7] text-[#4B3832] overflow-x-hidden">
       <SEO
-        title="Coffee Cabs | Luxury Outstation Cabs, Force Urbania & Tempo Traveller in Bengaluru"
-        description="Bengaluru's premier chauffeur-driven travel service. Book Innova Crysta, Force Urbania, Luxury Tempo Travellers & Mini Buses for outstation trips, airport transfers & corporate travel."
+        title="Bangalore Outstation Cabs & Taxi Service | Coffee Cabs"
+        description="Book reliable Bangalore outstation cabs with Coffee Cabs. Explore Karnataka, Coorg, Mysore, Chikmagalur and more with comfortable cars, experienced drivers and flexible travel packages."
         canonicalUrl="https://gagangowdap.github.io/coffee/"
         schemaJson={getHomePageSchema()}
       />
@@ -161,15 +161,11 @@ export default function HomePage() {
               </div>
 
               <h1 className="gsap-hero-headline text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.12] text-[#FFFDF7]">
-                RIDE TO RELAX.
-                <br />
-                <span>WE DO THE REST.</span>
+                Reliable Bangalore Outstation Cabs for Every Journey
               </h1>
 
               <p className="gsap-hero-desc text-xs sm:text-sm text-[#F5E6CA]/90 font-medium leading-relaxed max-w-lg">
-                Bengaluru&apos;s premier car and traveller service for airport
-                transfers, corporate travel, outstation journeys and group
-                transportation.
+                Affordable outstation taxi Bangalore and Bangalore car rental with driver for airport transfers, Bangalore weekend trips, corporate travel, and Karnataka tour packages from Bangalore.
               </p>
 
               <div className="gsap-hero-cta flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">

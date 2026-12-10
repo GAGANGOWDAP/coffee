@@ -9,8 +9,8 @@ export default function BookingPage() {
   return (
     <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
       <SEO
-        title="Plan Your Journey | Vehicle Booking & Enquiry | Coffee Cabs"
-        description="Book your outstation cab, Toyota Innova Crysta, Force Urbania or Tempo Traveller with Coffee Cabs. Phone: +91 76767 26209."
+        title="Online Cab Booking Bangalore | Outstation Taxi Booking | Coffee Cabs"
+        description="Fast online cab booking Bangalore with Coffee Cabs. Outstation cab booking Bangalore and Bangalore taxi booking for Innova Crysta, Force Urbania & Tempo Traveller."
         canonicalUrl="https://gagangowdap.github.io/coffee/booking"
         schemaJson={getBookingPageSchema()}
       />

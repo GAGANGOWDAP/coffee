@@ -79,8 +79,8 @@ export default function TravelIndexPage() {
   return (
     <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
-        title="100 Karnataka Travel Destinations & Outstation Cabs"
-        description="Explore 100 curated Karnataka travel destinations from Bengaluru. Filter by region, distance, and categories. Rent Toyota Innova Crysta & Force Urbania cabs."
+        title="Places to Visit Near Bangalore | Weekend Getaways & Karnataka Destinations | Coffee Cabs"
+        description="Discover 100 places to visit near Bangalore and weekend getaways from Bangalore. Explore Karnataka tourist destinations with Coffee Cabs."
         canonicalUrl="https://gagangowdap.github.io/coffee/travel"
         schemaJson={getTravelIndexSchema()}
       />

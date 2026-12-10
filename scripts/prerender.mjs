@@ -10,52 +10,52 @@ const BASE_URL = "https://gagangowdap.github.io/coffee";
 const STATIC_ROUTES = [
   {
     route: "/",
-    h1: "Ride to Relax. We Do the Rest.",
-    title:
-      "Coffee Cabs | Luxury Outstation Cabs, Force Urbania & Tempo Traveller in Bengaluru",
+    h1: "Reliable Bangalore Outstation Cabs for Every Journey",
+    title: "Bangalore Outstation Cabs & Taxi Service | Coffee Cabs",
     description:
-      "Bengaluru's premier chauffeur-driven travel service. Book Innova Crysta, Force Urbania, Luxury Tempo Travellers & Mini Buses for outstation trips, airport transfers & corporate travel.",
+      "Book reliable Bangalore outstation cabs with Coffee Cabs. Explore Karnataka, Coorg, Mysore, Chikmagalur and more with comfortable cars, experienced drivers and flexible travel packages.",
     isDetail: false,
   },
   {
     route: "/travel",
-    h1: "100 Karnataka Travel Destinations & Outstation Cabs",
-    title: "100 Karnataka Travel Destinations & Outstation Cabs | Coffee Cabs",
+    h1: "Explore Karnataka from Bengaluru",
+    title:
+      "Places to Visit Near Bangalore | Weekend Getaways & Karnataka Destinations | Coffee Cabs",
     description:
-      "Explore 100 curated Karnataka travel destinations from Bengaluru. Filter by region, distance, and categories. Rent Toyota Innova Crysta & Force Urbania cabs.",
+      "Discover 100 places to visit near Bangalore and weekend getaways from Bangalore. Explore Karnataka tourist destinations with Coffee Cabs.",
     isDetail: false,
   },
   {
     route: "/travel/packages",
     h1: "Outstation Tour Packages from Bengaluru",
-    title: "Outstation Tour Packages from Bengaluru | Coffee Cabs",
+    title:
+      "Karnataka Tour Packages from Bangalore | Weekend & Family Trips | Coffee Cabs",
     description:
-      "Explore custom outstation tour packages from Bengaluru. Heritage, Hill stations, Waterfalls, Wildlife & Coastal tours with private chauffeur vehicles.",
+      "Book Karnataka tour packages from Bangalore with Coffee Cabs. Explore Bangalore weekend trip packages and family trip packages from Bangalore with private chauffeurs.",
     isDetail: false,
   },
   {
     route: "/fleet",
-    h1: "Travel in Comfort. Arrive in Style.",
-    title:
-      "Fleet | Toyota Innova Crysta, Force Urbania & Tempo Traveller | Coffee Cabs",
+    h1: "TRAVEL IN COMFORT. ARRIVE IN STYLE.",
+    title: "Car Rental in Bangalore | SUV & Tempo Traveller Rental | Coffee Cabs",
     description:
-      "Explore the Coffee Cabs commercial fleet. Toyota Innova Crysta, Force Urbania 12-seater, 17-seater & Tempo Travellers with professional chauffeurs.",
+      "Car rental in Bangalore with Coffee Cabs. Book SUV rental with driver Bangalore, Toyota Innova Crysta, Force Urbania, and Tempo Traveller rental Bangalore.",
     isDetail: false,
   },
   {
     route: "/routes",
     h1: "Bengaluru Outstation Taxi Routes & Cabs",
-    title: "Bengaluru Outstation Taxi Routes & Cabs | Coffee Cabs",
+    title: "One Way Taxi Bangalore & Round Trip Outstation Cabs | Coffee Cabs",
     description:
-      "Book outstation cabs from Bengaluru to Mysuru, Coorg, Chikkamagaluru, Hampi, Udupi, Gokarna, Mangaluru, Ooty & Goa. One-way & round trip.",
+      "Book one way taxi Bangalore and round trip cab Bangalore with Coffee Cabs. Direct Bangalore to Mysore, Coorg, Chikmagalur, Hampi & Ooty cab service.",
     isDetail: false,
   },
   {
     route: "/booking",
     h1: "Plan Your Journey",
-    title: "Plan Your Journey | Vehicle Booking & Enquiry | Coffee Cabs",
+    title: "Online Cab Booking Bangalore | Outstation Taxi Booking | Coffee Cabs",
     description:
-      "Book your outstation cab, Toyota Innova Crysta, Force Urbania or Tempo Traveller with Coffee Cabs. Phone: +91 76767 26209.",
+      "Fast online cab booking Bangalore with Coffee Cabs. Outstation cab booking Bangalore and Bangalore taxi booking for Innova Crysta, Force Urbania & Tempo Traveller.",
     isDetail: false,
   },
   {
@@ -69,24 +69,28 @@ const STATIC_ROUTES = [
   {
     route: "/contact",
     h1: "Contact Coffee Cabs",
-    title: "Contact Coffee Cabs | 24/7 Dispatch & Booking Support",
+    title: "Coffee Cabs Bangalore | 24/7 Cab Service in Bangalore",
     description:
-      "Contact Coffee Cabs in Bengaluru for outstation cab bookings, corporate travel, and custom tour packages. Call +91 76767 26209.",
+      "Contact Coffee Cabs Bangalore for reliable cab service in Bangalore, outstation bookings, and corporate travel. Call +91 76767 26209.",
     isDetail: false,
   },
 ];
 
 function extractRecords(filePath, prefix, parentName, parentPath, buildTitle, buildDesc) {
   const raw = fs.readFileSync(path.resolve(filePath), "utf8");
-  const slugs = [...raw.matchAll(/(?:"slug"|slug):\s*["']([^"']+)["']/g)].map(
-    (m) => m[1]
-  );
-  const names = [
-    ...raw.matchAll(/(?:"title"|"name"|title|name):\s*["']([^"']+)["']/g),
-  ].map((m) => m[1]);
+  const slugMatches = [
+    ...raw.matchAll(/(?:"slug"|slug):\s*["']([^"']+)["']/g),
+  ];
 
-  return slugs.map((slug, idx) => {
-    const label = names[idx] || slug;
+  return slugMatches.map((m) => {
+    const slug = m[1];
+    const start = Math.max(0, m.index - 200);
+    const end = Math.min(raw.length, m.index + 200);
+    const windowText = raw.slice(start, end);
+    const nameMatch = windowText.match(
+      /(?:"title"|"name"|title|name):\s*["']([^"']+)["']/
+    );
+    const label = nameMatch ? nameMatch[1] : slug;
     return {
       route: `${prefix}/${slug}`,
       h1: label,
@@ -124,9 +128,9 @@ const routePages = extractRecords(
   "/routes",
   "Routes",
   "/routes",
-  (t) => `${t} | Outstation Cab Booking | Coffee Cabs`,
+  (t) => `${t} | One-Way & Round Trip Taxi | Coffee Cabs`,
   (t) =>
-    `Book ${t} with Coffee Cabs. Transparent owner-approved per-km fares for Innova Crysta, Force Urbania & Tempo Traveller.`
+    `Book ${t} one-way taxi or round-trip outstation cab with Coffee Cabs. Transparent owner-approved per-km fares for Innova Crysta, Force Urbania & Tempo Traveller.`
 );
 
 const destinationRoutes = extractRecords(
@@ -134,9 +138,9 @@ const destinationRoutes = extractRecords(
   "/travel/destinations",
   "Travel",
   "/travel",
-  (n) => `${n} Travel Guide & Outstation Cabs | Coffee Cabs`,
+  (n) => `Bangalore to ${n} Cab & Travel Guide | Coffee Cabs`,
   (n) =>
-    `Plan your trip to ${n} from Bengaluru with Coffee Cabs. Private chauffeur-driven cabs, travel tips & route info.`
+    `Book a reliable Bangalore to ${n} cab or taxi with Coffee Cabs. Explore ${n} with chauffeur-driven Innova Crysta, Force Urbania & Tempo Traveller.`
 );
 
 const ALL_ROUTES = [

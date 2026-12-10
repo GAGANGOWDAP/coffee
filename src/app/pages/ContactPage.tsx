@@ -64,8 +64,8 @@ export default function ContactPage() {
   return (
     <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
       <SEO
-        title="Get in Touch | Contact Coffee Cabs"
-        description="Have a question or need assistance? Reach out to Coffee Cabs. Call +91 76767 26209 or email info@coffeecabs.in."
+        title="Coffee Cabs Bangalore | 24/7 Cab Service in Bangalore"
+        description="Contact Coffee Cabs Bangalore for reliable cab service in Bangalore, outstation bookings, and corporate travel. Call +91 76767 26209."
         canonicalUrl="https://gagangowdap.github.io/coffee/contact"
         schemaJson={getContactPageSchema()}
       />

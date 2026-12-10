@@ -22,8 +22,8 @@ export default function RoutesIndexPage() {
   return (
     <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
-        title="Bengaluru Outstation Taxi Routes & Cabs"
-        description="Book outstation cabs from Bengaluru to Mysuru, Coorg, Chikkamagaluru, Hampi, Udupi, Gokarna, Mangaluru, Ooty & Goa. One-way & round trip."
+        title="One Way Taxi Bangalore & Round Trip Outstation Cabs | Coffee Cabs"
+        description="Book one way taxi Bangalore and round trip cab Bangalore with Coffee Cabs. Direct Bangalore to Mysore, Coorg, Chikmagalur, Hampi & Ooty cab service."
         canonicalUrl="https://gagangowdap.github.io/coffee/routes"
         schemaJson={getRoutesIndexSchema()}
       />
