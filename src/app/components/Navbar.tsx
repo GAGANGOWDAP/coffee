@@ -156,7 +156,7 @@ export default function Navbar() {
 
       {/* Mobile / Tablet Slide-Down Drawer */}
       {menuOpen && (
-        <div className="lg:hidden bg-[#FFFDF7] border-t border-[#DCC7AA] px-4 py-4 space-y-1 shadow-lg max-h-[calc(100svh-72px)] overflow-y-auto">
+        <div className="lg:hidden pointer-events-auto max-w-6xl mx-auto mt-2 bg-[#FFFDF7] border border-[#DCC7AA] rounded-3xl px-4 py-4 space-y-1 shadow-lg max-h-[calc(100svh-96px)] overflow-y-auto">
           {[...PRIMARY_LINKS, ...MORE_LINKS].map((link) => (
             <Link
               key={link.to}
