@@ -20,7 +20,7 @@ export default function RoutesIndexPage() {
   }, [searchQuery]);
 
   return (
-    <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
+    <div className="bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
         title="One Way Taxi Bangalore & Round Trip Outstation Cabs | Coffee Cabs"
         description="Book one way taxi Bangalore and round trip cab Bangalore with Coffee Cabs. Direct Bangalore to Mysore, Coorg, Chikmagalur, Hampi & Ooty cab service."
@@ -28,7 +28,7 @@ export default function RoutesIndexPage() {
         schemaJson={getRoutesIndexSchema()}
       />
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
         <img
           src={`${import.meta.env.BASE_URL}images/routes-hero.jpg`}
           alt="Misty green hills along Karnataka outstation highway"

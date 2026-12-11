@@ -7,7 +7,7 @@ export default function BookingPage() {
   const whatsappMsg = encodeURIComponent("Hi Coffee Cabs! I'd like to inquire about cab booking and availability.");
 
   return (
-    <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
+    <div className="bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
       <SEO
         title="Online Cab Booking Bangalore | Outstation Taxi Booking | Coffee Cabs"
         description="Fast online cab booking Bangalore with Coffee Cabs. Outstation cab booking Bangalore and Bangalore taxi booking for Innova Crysta, Force Urbania & Tempo Traveller."
@@ -16,7 +16,7 @@ export default function BookingPage() {
       />
 
       {/* Hero / Form Header (Section 2) */}
-      <section className="min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 bg-[#F5E6CA] border-b border-[#DCC7AA]">
+      <section className="min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#F5E6CA] border-b border-[#DCC7AA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 text-xs tracking-widest uppercase text-[#6F4E37] mb-3.5 font-extrabold bg-[#FFFDF7] border border-[#DCC7AA] px-4 py-1.5 rounded-full shadow-xs">
             <ShieldCheck size={14} className="text-[#6F4E37]" />

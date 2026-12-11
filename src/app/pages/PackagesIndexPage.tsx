@@ -144,7 +144,7 @@ export default function PackagesIndexPage() {
     sortBy !== "default";
 
   return (
-    <div className="pt-20 bg-[#F5EBDD] text-[#4B3832] min-h-screen overflow-x-hidden">
+    <div className="bg-[#F5EBDD] text-[#4B3832] min-h-screen overflow-x-hidden">
       <SEO
         title="Karnataka Tour Packages from Bangalore | Weekend & Family Trips | Coffee Cabs"
         description="Book Karnataka tour packages from Bangalore with Coffee Cabs. Explore Bangalore weekend trip packages and family trip packages from Bangalore with private chauffeurs."
@@ -153,7 +153,7 @@ export default function PackagesIndexPage() {
       />
 
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 px-4 sm:px-8 text-center overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-8 text-center overflow-hidden">
         <img
           src={`${import.meta.env.BASE_URL}images/packages-hero.jpg`}
           alt="Hampi Karnataka sunset heritage landscape"

@@ -27,7 +27,7 @@ export default function DestinationCard({ destination }: DestinationCardProps) {
           />
 
           {/* Region Badge */}
-          <div className="absolute top-4 left-4 bg-[#FFFDF7]/90 backdrop-blur-md text-[#4B3832] text-[11px] font-extrabold px-3 py-1.5 rounded-full border border-[#DCC7AA] uppercase tracking-wider shadow-sm">
+          <div className="absolute top-4 left-4 bg-[#FFFDF7]/90 text-[#4B3832] text-[11px] font-extrabold px-3 py-1.5 rounded-full border border-[#DCC7AA] uppercase tracking-wider shadow-sm">
             {destination.region}
           </div>
 

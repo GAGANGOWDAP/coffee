@@ -40,7 +40,7 @@ export default function FleetPage() {
   const comparedVehicles = VEHICLES.filter((v) => selectedCompareIds.includes(v.id));
 
   return (
-    <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
+    <div className="bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
         title="Car Rental in Bangalore | SUV & Tempo Traveller Rental | Coffee Cabs"
         description="Car rental in Bangalore with Coffee Cabs. Book SUV rental with driver Bangalore, Toyota Innova Crysta, Force Urbania, and Tempo Traveller rental Bangalore."
@@ -48,7 +48,7 @@ export default function FleetPage() {
         schemaJson={getFleetIndexSchema()}
       />
       {/* ── A. PREMIUM HERO SECTION ── */}
-      <section className="relative min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] overflow-hidden">
+      <section className="relative min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] overflow-hidden">
         <img
           src={`${import.meta.env.BASE_URL}images/fleet-hero.jpg`}
           alt="Sunlit forest road for Coffee Cabs fleet"

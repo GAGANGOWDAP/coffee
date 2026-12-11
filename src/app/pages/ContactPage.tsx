@@ -62,7 +62,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
+    <div className="bg-[#FFFDF7] text-[#4B3832] min-h-screen pb-16 sm:pb-24">
       <SEO
         title="Coffee Cabs Bangalore | 24/7 Cab Service in Bangalore"
         description="Contact Coffee Cabs Bangalore for reliable cab service in Bangalore, outstation bookings, and corporate travel. Call +91 76767 26209."
@@ -71,17 +71,28 @@ export default function ContactPage() {
       />
 
       {/* ── HERO SECTION (Section 3) ── */}
-      <section className="min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 bg-[#F5E6CA] border-b border-[#DCC7AA]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 text-xs tracking-widest uppercase text-[#6F4E37] mb-3 font-extrabold bg-[#FFFDF7] border border-[#DCC7AA] px-4 py-1.5 rounded-full shadow-xs">
+      <section className="relative overflow-hidden min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#4B3832]">
+        <img
+          src={`${import.meta.env.BASE_URL}images/contact-hero.jpg`}
+          alt="Misty green hills and winding estate road in Karnataka"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-[#3D302B]/75 via-[#3D302B]/65 to-[#3D302B]/85"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="inline-flex items-center gap-2 text-xs tracking-widest uppercase text-[#D8A92E] mb-3 font-extrabold bg-[#3D302B]/70 border border-[#D8A92E]/40 px-4 py-1.5 rounded-full shadow-xs">
             LET'S CONNECT
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-extrabold text-[#4B3832] mb-3 tracking-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-[#FFFDF7] mb-3 tracking-tight">
             Get in Touch
           </h1>
 
-          <p className="text-[#6F4E37] text-xs sm:text-sm max-w-xl mx-auto leading-relaxed font-medium">
+          <p className="text-[#FFFDF7]/90 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed font-medium">
             Have a question, need help with your journey, or want to discuss your travel requirements? Reach out to Coffee Cabs and our team will get back to you.
           </p>
         </div>

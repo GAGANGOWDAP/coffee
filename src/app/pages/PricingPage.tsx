@@ -28,7 +28,7 @@ export default function PricingPage() {
   const activeVehicle = VEHICLES[selectedMobileVehicle];
 
   return (
-    <div ref={pageRef} className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
+    <div ref={pageRef} className="bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
         title="Tariff & Outstation Cab Pricing | Coffee Cabs"
         description="Official per-km pricing, driver allowance, minimum billing distance, and transparent outstation cab rules for Coffee Cabs."
@@ -36,15 +36,26 @@ export default function PricingPage() {
         schemaJson={getPricingPageSchema()}
       />
       {/* Header */}
-      <section className="min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 bg-[#F5E6CA] border-b border-[#DCC7AA]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-8 text-center gsap-pricing-fade">
-          <div className="text-xs tracking-widest uppercase text-[#6F4E37] mb-3 font-extrabold bg-[#FFFDF7] border border-[#DCC7AA] px-4 py-1.5 rounded-full inline-block shadow-sm">
+      <section className="relative overflow-hidden min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#4B3832]">
+        <img
+          src={`${import.meta.env.BASE_URL}images/pricing-hero.jpg`}
+          alt="Scenic mountain highway in Karnataka"
+          loading="eager"
+          decoding="async"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-[#3D302B]/75 via-[#3D302B]/65 to-[#3D302B]/85"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 text-center gsap-pricing-fade">
+          <div className="text-xs tracking-widest uppercase text-[#D8A92E] mb-3 font-extrabold bg-[#3D302B]/70 border border-[#D8A92E]/40 px-4 py-1.5 rounded-full inline-block shadow-sm">
             Transparent Tariff
           </div>
-          <h1 className="text-3xl sm:text-5xl font-bold text-[#4B3832] mb-3">
+          <h1 className="text-3xl sm:text-5xl font-bold text-[#FFFDF7] mb-3">
             Official Per-Km Pricing & Allowance
           </h1>
-          <p className="text-[#6F4E37] text-sm sm:text-base max-w-lg mx-auto">
+          <p className="text-[#FFFDF7]/90 text-sm sm:text-base max-w-lg mx-auto">
             Zero hidden charges. Complete clarity on per-km rates, driver allowance, minimum billing distance, and outstation rules.
           </p>
         </div>

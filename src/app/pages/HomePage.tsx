@@ -57,30 +57,59 @@ export default function HomePage() {
 
   const faqs = [
     {
-      q: "What are the pricing rules and tariff terms for Coffee Cabs?",
-      a: "We follow owner-approved per-kilometer rates (e.g., ₹19/km for Innova Crysta, ₹35/km for 7+1 TT Recliner, ₹38-₹50/km for Force Urbania variants, and ₹55/km for Luxury Buses) with a standard 300 km/day minimum billing rule plus driver daily allowance. When you submit a booking enquiry, our reservation team confirms the available vehicle and exact applicable price.",
+      q: "What is the best outstation cab service in Bangalore?",
+      a: "Coffee Cabs is a reliable choice for Bangalore outstation cabs, offering a 100% owned, commercial-permit registered fleet with experienced drivers for Coorg, Mysore, Chikmagalur, Ooty, Wayanad, and across Karnataka.",
+      link: { to: "/fleet", label: "Explore Our Fleet" },
     },
     {
-      q: "What makes the Force Urbania and Tempo Traveller Maharaja seats special?",
-      a: "Our Force Urbania and 7+1 Luxury Tempo Travellers feature ultra-wide, plush leather Maharaja-style recliners with individual armrests, leg support, individual AC blowers, ambient LED lighting, and individual USB charging ports for private-jet level comfort.",
+      q: "Where can I find affordable taxi services in Bangalore?",
+      a: "You can book transparent, owner-approved per-kilometer outstation taxis directly with Coffee Cabs without middleman markups. Check our official tariff and driver allowance details before you travel.",
+      link: { to: "/pricing", label: "View Official Pricing" },
     },
     {
-      q: "How do I book a vehicle with Coffee Cabs?",
-      a: "Booking takes under 60 seconds! Simply choose your vehicle or destination, click 'Book via WhatsApp' or call us directly at +91 76767 26209. We provide instant availability, fixed quotes, and driver confirmation.",
+      q: "How can I book cheap outstation cabs from Bangalore?",
+      a: "Booking directly with a fleet owner like Coffee Cabs helps you avoid aggregator surge pricing. Share your travel dates, pickup point, and destination on our booking page or via WhatsApp (+91 76767 26209) for a clear quote.",
+      link: { to: "/booking", label: "Request a Quote" },
     },
     {
-      q: "Can I request custom multi-stop trip itineraries?",
-      a: "Yes! Simply use our Booking & Enquiry form or contact us directly on WhatsApp with your desired itinerary, stops, and dates. Our team will verify fleet availability and provide you with an owner-confirmed booking price.",
+      q: "Can I book outstation cabs in Bangalore with a driver?",
+      a: "Yes. Every Coffee Cabs vehicle — from Innova Crysta and Force Urbania to 7+1 Luxury Tempo Travellers — comes with an experienced, uniformed chauffeur familiar with Karnataka highways and hill-station routes.",
+      link: { to: "/fleet", label: "View Chauffeur-Driven Vehicles" },
     },
     {
-      q: "Does Coffee Cabs own its fleet?",
-      a: "Yes, 100% of our fleet is fully owned, commercial-permit registered, insured, and maintained in-house to guarantee top cleanliness, mechanical safety, and dual-AC performance.",
+      q: "Do you offer round-trip outstation cabs from Bangalore?",
+      a: "Yes, we offer both round-trip outstation cabs and one-way drops from Bangalore to popular Karnataka and South India destinations, as well as multi-day Karnataka tour packages.",
+      link: { to: "/routes", label: "Browse Outstation Routes" },
     },
     {
-      q: "Are airport transfers and local Bangalore sightseeing available?",
-      a: "Absolutely. We offer local Bangalore packages (8 hours / 80 km) as well as pickup and drop services to Kempegowda International Airport (BLR) with 24/7 driver availability.",
+      q: "How can I book an outstation cab online in Bangalore?",
+      a: "Fill out our online Booking & Enquiry form with your trip type, pickup date, and vehicle preference, or message us directly on WhatsApp (+91 76767 26209) for quick availability and driver confirmation.",
+      link: { to: "/booking", label: "Book Online Now" },
+    },
+    {
+      q: "What are the taxi rates in Bangalore for outstation trips?",
+      a: "Coffee Cabs follows transparent per-kilometer rates (such as ₹19/km for Innova Crysta, ₹35/km for 7+1 TT Recliner, ₹38–₹50/km for Force Urbania variants, and ₹55/km for Luxury Buses) with a 300 km/day minimum billing rule plus driver daily allowance.",
+      link: { to: "/pricing", label: "See Full Rate Card" },
+    },
+    {
+      q: "What cab services does Coffee Cabs offer in Bangalore?",
+      a: "We provide Bangalore outstation cabs, round-trip and one-way taxis, Kempegowda Airport transfers, corporate car rentals, family weekend trip packages, and luxury group transportation.",
+      link: { to: "/travel/packages", label: "Explore Karnataka Packages" },
     },
   ];
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.a,
+      },
+    })),
+  };
 
   // GSAP Animations with reduced-motion & hash-navigation safety
   useGSAP(
@@ -128,7 +157,7 @@ export default function HomePage() {
         title="Bangalore Outstation Cabs & Taxi Service | Coffee Cabs"
         description="Book reliable Bangalore outstation cabs with Coffee Cabs. Explore Karnataka, Coorg, Mysore, Chikmagalur and more with comfortable cars, experienced drivers and flexible travel packages."
         canonicalUrl="https://gagangowdap.github.io/coffee/"
-        schemaJson={getHomePageSchema()}
+        schemaJson={[getHomePageSchema(), faqSchema]}
       />
 
       {/* ── 1. HERO + PLAN YOUR JOURNEY ── */}
@@ -554,11 +583,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── 6. POPULAR ROUTES (CONSOLIDATED) ── */}
-      <div className="bg-[#F5E6CA] border-b border-[#DCC7AA] py-2">
-        <PopularRoutesSection />
-      </div>
-
       {/* ── 7. FAQ SECTION ── */}
       <section className="gsap-section-reveal py-14 sm:py-20 bg-[#FFFDF7]">
         <div className="max-w-4xl mx-auto px-4 sm:px-8">
@@ -593,7 +617,15 @@ export default function HomePage() {
                 </button>
                 {openFaqIndex === index && (
                   <div className="px-5 pb-5 text-xs text-[#6F4E37] leading-relaxed border-t border-[#DCC7AA] pt-3 font-medium">
-                    {faq.a}
+                    <p>{faq.a}</p>
+                    {faq.link && (
+                      <Link
+                        to={faq.link.to}
+                        className="inline-flex items-center gap-1 mt-2.5 text-[#3D302B] font-bold underline decoration-[#D8A92E] underline-offset-4 hover:text-[#6F4E37]"
+                      >
+                        {faq.link.label} <ArrowRight size={13} />
+                      </Link>
+                    )}
                   </div>
                 )}
               </div>

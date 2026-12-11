@@ -78,32 +78,33 @@ export default function Navbar() {
   const isMoreActive = MORE_LINKS.some((item) => isActive(item.to));
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#FFFDF7] text-[#3D302B] border-b border-[#DCC7AA] shadow-xs">
+    <header className="fixed top-3 left-0 right-0 z-50 px-3 sm:px-6 pointer-events-none">
       <nav
         aria-label="Main Navigation"
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-6"
+        className="pointer-events-auto max-w-6xl mx-auto bg-[#FFFDF7] text-[#3D302B] border border-[#DCC7AA]/80 rounded-full px-3 sm:px-5 h-[60px] sm:h-[68px] flex items-center justify-between gap-4 shadow-[0_10px_30px_rgba(61,48,43,0.12),inset_0_1px_0_rgba(255,255,255,0.9)]"
       >
-        {/* Logo */}
+        {/* Left: Direct Logo */}
         <Link
           to="/"
-          className="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6F4E37] rounded-lg py-1"
+          className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6F4E37] rounded-lg py-1 pl-1"
+          aria-label="Coffee Cabs Home"
         >
           <img
             src={`${import.meta.env.BASE_URL}images/logo.png`}
             alt="Coffee Cabs"
             decoding="sync"
             style={{ imageRendering: "-webkit-optimize-contrast" }}
-            className="h-12 sm:h-14 w-auto object-contain"
+            className="h-14 sm:h-16 w-auto object-contain"
           />
         </Link>
 
-        {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-7">
+        {/* Center: Desktop Navigation Links */}
+        <div className="hidden lg:flex items-center justify-center gap-6 xl:gap-7">
           {PRIMARY_LINKS.map((link) => (
             <Link
               key={link.to}
               to={link.to}
-              className={`text-sm font-semibold transition-colors py-2 relative ${
+              className={`text-sm font-semibold transition-colors py-1.5 relative whitespace-nowrap ${
                 isActive(link.to)
                   ? "text-[#6F4E37] font-bold"
                   : "text-[#3D302B] hover:text-[#6F4E37]"
@@ -115,73 +116,28 @@ export default function Navbar() {
               )}
             </Link>
           ))}
-
-          {/* More Dropdown */}
-          <div ref={moreRef} className="relative">
-            <button
-              type="button"
-              onClick={() => setMoreOpen((prev) => !prev)}
-              aria-expanded={moreOpen}
-              aria-haspopup="menu"
-              className={`inline-flex items-center gap-1 text-sm font-semibold transition-colors py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6F4E37] rounded-md ${
-                isMoreActive || moreOpen
-                  ? "text-[#6F4E37] font-bold"
-                  : "text-[#3D302B] hover:text-[#6F4E37]"
-              }`}
-            >
-              <span>More</span>
-              <ChevronDown
-                size={15}
-                className={`transition-transform duration-200 ${
-                  moreOpen ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-
-            {moreOpen && (
-              <div
-                role="menu"
-                className="absolute right-0 mt-2 w-44 bg-[#FFFDF7] border border-[#DCC7AA] rounded-2xl shadow-lg py-1.5 z-50"
-              >
-                {MORE_LINKS.map((item) => (
-                  <Link
-                    key={item.to}
-                    to={item.to}
-                    role="menuitem"
-                    onClick={() => setMoreOpen(false)}
-                    className={`block px-4 py-2.5 text-sm font-semibold transition-colors ${
-                      isActive(item.to)
-                        ? "bg-[#F5EBDD] text-[#6F4E37] font-bold"
-                        : "text-[#3D302B] hover:bg-[#F5EBDD]/60 hover:text-[#6F4E37]"
-                    }`}
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </div>
+          <Link
+            to="/contact"
+            className={`text-sm font-semibold transition-colors py-1.5 relative whitespace-nowrap ${
+              isActive("/contact")
+                ? "text-[#6F4E37] font-bold"
+                : "text-[#3D302B] hover:text-[#6F4E37]"
+            }`}
+          >
+            Contact
+            {isActive("/contact") && (
+              <span className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#6F4E37] rounded-full" />
             )}
-          </div>
+          </Link>
         </div>
 
-        {/* Desktop Right Actions */}
+        {/* Right: Book Now Pill CTA */}
         <div className="hidden lg:flex items-center gap-3 shrink-0">
-          <a
-            href="https://wa.me/917676726209?text=Hi%20Coffee%20Cabs!%20I%20would%20like%20to%20inquire%20about%20a%20cab%20booking."
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackWhatsAppClick("navbar")}
-            aria-label="Chat on WhatsApp"
-            className="w-10 h-10 rounded-full border border-[#DCC7AA] text-[#6F4E37] hover:bg-[#F5E6CA] flex items-center justify-center transition-colors"
-          >
-            <MessageCircle size={18} />
-          </a>
-
           <Link
             to="/booking"
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#6F4E37] hover:bg-[#4B3832] text-[#FFFDF7] text-xs font-extrabold uppercase tracking-wider rounded-full transition-colors shadow-xs min-h-[42px]"
+            className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#3D302B] hover:bg-[#4B3832] text-[#FFFDF7] text-sm font-bold tracking-wide shadow-sm transition-all whitespace-nowrap"
           >
-            <span>Request Booking</span>
-            <ArrowRight size={14} />
+            Book Now
           </Link>
         </div>
 

@@ -43,10 +43,10 @@ function PageLoader() {
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#FFFDF7] text-[#4B3832] overflow-x-hidden relative">
+    <div className="min-h-screen bg-[#FFFDF7] text-[#4B3832] overflow-x-clip relative">
       <ScrollToTop />
       <Navbar />
-      <main className="pb-20 sm:pb-0">
+      <main className="pb-24 sm:pb-0">
         <Suspense fallback={<PageLoader />}>
           <Routes>
             <Route path="/" element={<HomePage />} />

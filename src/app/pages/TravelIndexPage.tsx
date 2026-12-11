@@ -77,7 +77,7 @@ export default function TravelIndexPage() {
   }, [selectedCategory, selectedRegion, selectedDistance, onlyFeatured]);
 
   return (
-    <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
+    <div className="bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
         title="Places to Visit Near Bangalore | Weekend Getaways & Karnataka Destinations | Coffee Cabs"
         description="Discover 100 places to visit near Bangalore and weekend getaways from Bangalore. Explore Karnataka tourist destinations with Coffee Cabs."
@@ -85,7 +85,7 @@ export default function TravelIndexPage() {
         schemaJson={getTravelIndexSchema()}
       />
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[calc(100svh-5rem)] flex flex-col justify-center py-10 sm:py-14 overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
         <img
           src={`${import.meta.env.BASE_URL}images/travel-hero.jpg`}
           alt="Lush green Western Ghats hills of Karnataka"
