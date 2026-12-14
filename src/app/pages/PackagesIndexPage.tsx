@@ -153,9 +153,9 @@ export default function PackagesIndexPage() {
       />
 
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-8 text-center overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-14 px-4 sm:px-8 text-center overflow-hidden">
         <img
-          src={`${import.meta.env.BASE_URL}images/packages-hero.jpg`}
+          src={`${import.meta.env.BASE_URL}images/packages-hero.webp`}
           alt="Hampi Karnataka sunset heritage landscape"
           loading="eager"
           decoding="async"
@@ -273,7 +273,7 @@ export default function PackagesIndexPage() {
             </div>
 
             {/* Duration Filter Pills */}
-            <div className="flex flex-wrap items-center gap-2 pt-1">
+            <div className="flex flex-nowrap overflow-x-auto sm:flex-wrap items-center gap-2 pt-1 pb-1">
               <span className="text-[11px] font-bold text-[#6F4E37] uppercase tracking-wider mr-1">
                 Duration:
               </span>

@@ -85,9 +85,9 @@ export default function TravelIndexPage() {
         schemaJson={getTravelIndexSchema()}
       />
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
         <img
-          src={`${import.meta.env.BASE_URL}images/travel-hero.jpg`}
+          src={`${import.meta.env.BASE_URL}images/travel-hero.webp`}
           alt="Lush green Western Ghats hills of Karnataka"
           loading="eager"
           decoding="async"
@@ -164,7 +164,7 @@ export default function TravelIndexPage() {
             <span className="text-[11px] font-bold text-[#6F4E37] uppercase tracking-wider block mb-2">
               BY CATEGORY:
             </span>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-nowrap overflow-x-auto sm:flex-wrap gap-2 pb-1">
               {categories.map((cat) => (
                 <button
                   key={cat}
@@ -186,7 +186,7 @@ export default function TravelIndexPage() {
             <span className="text-[11px] font-bold text-[#6F4E37] uppercase tracking-wider block mb-2">
               BY REGION:
             </span>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-nowrap overflow-x-auto sm:flex-wrap gap-2 pb-1">
               {regions.map((reg) => (
                 <button
                   key={reg}
@@ -208,7 +208,7 @@ export default function TravelIndexPage() {
             <span className="text-[11px] font-bold text-[#6F4E37] uppercase tracking-wider block mb-2">
               BY DISTANCE FROM BENGALURU:
             </span>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-nowrap overflow-x-auto sm:flex-wrap gap-2 pb-1">
               {distanceRanges.map((dist) => (
                 <button
                   key={dist.value}

@@ -14,7 +14,7 @@ export default function PackageCard({ pkg }: PackageCardProps) {
   const fallbackSrc =
     primaryDestination?.heroImage ||
     `${import.meta.env.BASE_URL}images/destinations/001-bengaluru.webp`;
-  const imageSrc = `${import.meta.env.BASE_URL}images/packages/${pkg.id}.png`;
+  const imageSrc = `${import.meta.env.BASE_URL}images/packages/${pkg.id}.webp`;
 
   const shortDescription =
     pkg.dayWiseItinerary[0]?.highlights?.slice(0, 2).join(" • ") || pkg.route;

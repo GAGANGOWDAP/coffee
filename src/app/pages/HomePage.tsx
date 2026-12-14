@@ -161,10 +161,10 @@ export default function HomePage() {
       />
 
       {/* ── 1. HERO + PLAN YOUR JOURNEY ── */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#4B3832]">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#4B3832]">
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src={`${import.meta.env.BASE_URL}images/packages/western-ghats-1.png`}
+            src={`${import.meta.env.BASE_URL}images/packages/western-ghats-1.webp`}
             alt="Winding highway through the misty green Western Ghats of Karnataka"
             {...({ fetchpriority: "high" } as React.ImgHTMLAttributes<HTMLImageElement>)}
             loading="eager"

@@ -71,9 +71,9 @@ export default function ContactPage() {
       />
 
       {/* ── HERO SECTION (Section 3) ── */}
-      <section className="relative overflow-hidden min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#4B3832]">
+      <section className="relative overflow-hidden min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#4B3832]">
         <img
-          src={`${import.meta.env.BASE_URL}images/contact-hero.jpg`}
+          src={`${import.meta.env.BASE_URL}images/contact-hero.webp`}
           alt="Misty green hills and winding estate road in Karnataka"
           loading="eager"
           decoding="async"

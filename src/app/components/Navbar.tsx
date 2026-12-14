@@ -25,7 +25,10 @@ export default function Navbar() {
   const moreRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 16);
+    const handleScroll = () => {
+      const next = window.scrollY > 16;
+      setScrolled((prev) => (prev === next ? prev : next));
+    };
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -94,7 +97,7 @@ export default function Navbar() {
             alt="Coffee Cabs"
             decoding="sync"
             style={{ imageRendering: "-webkit-optimize-contrast" }}
-            className="h-14 sm:h-16 w-auto object-contain"
+            className="h-11 sm:h-14 lg:h-16 w-auto object-contain"
           />
         </Link>
 

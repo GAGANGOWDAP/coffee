@@ -575,7 +575,7 @@ export default function BookingForm({
                 </div>
               )}
 
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div className="grid grid-cols-1 min-[375px]:grid-cols-2 sm:grid-cols-3 gap-3">
                 {VEHICLES.slice(0, 3).map((v) => {
                   const isSelected = preferredVehicle === v.id;
                   return (
@@ -593,6 +593,8 @@ export default function BookingForm({
                           <img
                             src={v.image}
                             alt={v.name}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover"
                           />
                         </div>

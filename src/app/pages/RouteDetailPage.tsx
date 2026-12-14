@@ -230,6 +230,8 @@ export default function RouteDetailPage() {
                   <img
                     src={v.image}
                     alt={v.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-20 h-16 object-cover rounded-xl shrink-0"
                   />
                   <div>

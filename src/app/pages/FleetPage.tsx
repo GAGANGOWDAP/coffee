@@ -48,9 +48,9 @@ export default function FleetPage() {
         schemaJson={getFleetIndexSchema()}
       />
       {/* ── A. PREMIUM HERO SECTION ── */}
-      <section className="relative min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] overflow-hidden">
+      <section className="relative min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-14 bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] overflow-hidden">
         <img
-          src={`${import.meta.env.BASE_URL}images/fleet-hero.jpg`}
+          src={`${import.meta.env.BASE_URL}images/fleet-hero.webp`}
           alt="Sunlit forest road for Coffee Cabs fleet"
           loading="eager"
           decoding="async"

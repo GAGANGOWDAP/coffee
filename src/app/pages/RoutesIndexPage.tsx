@@ -28,9 +28,9 @@ export default function RoutesIndexPage() {
         schemaJson={getRoutesIndexSchema()}
       />
       {/* HEADER HERO */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] border-b border-[#DCC7AA] min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-14 overflow-hidden">
         <img
-          src={`${import.meta.env.BASE_URL}images/routes-hero.jpg`}
+          src={`${import.meta.env.BASE_URL}images/routes-hero.webp`}
           alt="Misty green hills along Karnataka outstation highway"
           loading="eager"
           decoding="async"

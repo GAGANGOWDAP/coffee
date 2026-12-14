@@ -6,7 +6,7 @@
 export const SITE_URL = "https://gagangowdap.github.io/coffee";
 export const BRAND_NAME = "Coffee Cabs";
 export const BRAND_LOGO = `${SITE_URL}/images/logo.png`;
-export const BRAND_IMAGE = `${SITE_URL}/images/hero.png`;
+export const BRAND_IMAGE = `${SITE_URL}/images/hero.webp`;
 export const BRAND_PHONE = "+91-7676726209";
 export const BRAND_EMAIL = "info@coffeecabs.in";
 

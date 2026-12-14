@@ -13,7 +13,7 @@ export default function MobileStickyActionBar() {
 
   return (
     <div
-      className="sm:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] pointer-events-none"
+      className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] pointer-events-none"
       aria-label="Quick mobile action bar"
     >
       <nav

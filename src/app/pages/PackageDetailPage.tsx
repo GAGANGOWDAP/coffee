@@ -61,7 +61,7 @@ export default function PackageDetailPage() {
   const fallbackHeroImg =
     includedDestinations[0]?.heroImage ||
     `${import.meta.env.BASE_URL}images/destinations/001-bengaluru.webp`;
-  const heroImg = `${import.meta.env.BASE_URL}images/packages/${pkg.id}.png`;
+  const heroImg = `${import.meta.env.BASE_URL}images/packages/${pkg.id}.webp`;
 
   const whatsappMsg = encodeURIComponent(
     `Hi Coffee Cabs! I would like to inquire about booking the "${pkg.title}" (${pkg.duration}). Please share vehicle availability & fare details.`
@@ -276,6 +276,8 @@ export default function PackageDetailPage() {
                   <img
                     src={v.image}
                     alt={v.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-20 h-16 object-cover rounded-xl shrink-0"
                   />
                   <div className="min-w-0 flex-1">
