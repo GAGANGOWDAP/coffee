@@ -282,7 +282,7 @@ export default function RouteDetailPage() {
         {/* RIGHT COLUMN - BOOKING CTA & RELATED DESTINATIONS */}
         <div className="space-y-8">
           {/* BOOKING CARD */}
-          <div className="bg-[#FFFDF7] border border-[#DCC7AA] rounded-3xl p-6 shadow-md sticky top-28">
+          <div className="bg-[#FFFDF7] border border-[#DCC7AA] rounded-3xl p-6 shadow-md">
             <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#6F4E37] bg-[#F5E6CA] px-3 py-1 rounded-full border border-[#DCC7AA] inline-block mb-3">
               OUTSTATION CAB BOOKING
             </span>

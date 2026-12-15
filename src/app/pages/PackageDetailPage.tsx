@@ -375,7 +375,7 @@ export default function PackageDetailPage() {
 
         {/* RIGHT COLUMN - HIGH-CONTRAST STICKY BOOKING SIDEBAR */}
         <div className="space-y-8">
-          <div className="bg-[#3D302B] text-[#FFFDF7] border border-[#6F4E37] rounded-3xl p-6 shadow-lg sticky top-28">
+          <div className="bg-[#3D302B] text-[#FFFDF7] border border-[#6F4E37] rounded-3xl p-6 shadow-lg">
             <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#3D302B] bg-[#D8A92E] px-3 py-1 rounded-full inline-block mb-3">
               TRANSPARENT PRICING
             </span>
