@@ -161,7 +161,7 @@ export default function HomePage() {
       />
 
       {/* ── 1. HERO + PLAN YOUR JOURNEY ── */}
-      <section className="relative bg-[#3D302B] text-[#FFFDF7] min-h-[100svh] flex flex-col justify-center pt-20 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#4B3832]">
+      <section className="relative bg-[#3D302B] text-[#FFFDF7] min-h-[100svh] flex flex-col justify-center pt-24 sm:pt-28 pb-10 sm:pb-12 overflow-hidden border-b border-[#4B3832]">
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
             src={`${import.meta.env.BASE_URL}images/packages/western-ghats-1.webp`}
@@ -180,27 +180,27 @@ export default function HomePage() {
           />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
-            <div className="lg:col-span-5 flex flex-col justify-center text-left space-y-4">
-              <div className="gsap-hero-eyebrow inline-flex items-center">
-                <span className="text-xs uppercase tracking-[0.2em] font-extrabold text-[#D8A92E]">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center">
+            <div className="lg:col-span-5 flex flex-col justify-center text-left">
+              <div className="gsap-hero-eyebrow inline-flex items-center mb-5 sm:mb-4">
+                <span className="text-[11px] sm:text-xs uppercase tracking-[0.14em] sm:tracking-[0.2em] font-extrabold text-[#D8A92E] text-balance">
                   PREMIUM TRAVEL • BENGALURU &amp; BEYOND
                 </span>
               </div>
 
-              <h1 className="gsap-hero-headline text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.12] text-[#FFFDF7]">
+              <h1 className="gsap-hero-headline text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.18] sm:leading-[1.12] text-[#FFFDF7] mb-4">
                 Reliable Bangalore Outstation Cabs for Every Journey
               </h1>
 
-              <p className="gsap-hero-desc text-xs sm:text-sm text-[#F5E6CA]/90 font-medium leading-relaxed max-w-lg">
+              <p className="gsap-hero-desc text-[13px] sm:text-sm text-[#F5E6CA]/90 font-medium leading-[1.65] sm:leading-relaxed max-w-lg mb-7 sm:mb-6">
                 Affordable outstation taxi Bangalore and Bangalore car rental with driver for airport transfers, Bangalore weekend trips, corporate travel, and Karnataka tour packages from Bangalore.
               </p>
 
-              <div className="gsap-hero-cta flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+              <div className="gsap-hero-cta flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-3">
                 <Link
                   to="/booking"
-                  className="px-6 py-3.5 bg-[#D8A92E] text-[#3D302B] text-xs uppercase tracking-wider font-extrabold rounded-full hover:bg-[#c49722] transition-all duration-300 text-center shadow-md flex items-center justify-center gap-2 group min-h-[46px]"
+                  className="w-full sm:w-auto px-6 py-3.5 bg-[#D8A92E] text-[#3D302B] text-xs uppercase tracking-wider font-extrabold rounded-full hover:bg-[#c49722] transition-all duration-300 text-center shadow-md flex items-center justify-center gap-2 group min-h-[48px]"
                 >
                   BOOK YOUR RIDE{" "}
                   <ArrowRight
@@ -210,7 +210,7 @@ export default function HomePage() {
                 </Link>
                 <Link
                   to="/fleet"
-                  className="px-6 py-3.5 bg-transparent border border-[#F5E6CA]/50 text-[#FFFDF7] hover:bg-[#FFFDF7]/10 text-xs uppercase tracking-wider font-bold rounded-full transition-all duration-300 text-center flex items-center justify-center gap-2 group min-h-[46px]"
+                  className="w-full sm:w-auto px-6 py-3.5 bg-transparent border border-[#F5E6CA]/50 text-[#FFFDF7] hover:bg-[#FFFDF7]/10 text-xs uppercase tracking-wider font-bold rounded-full transition-all duration-300 text-center flex items-center justify-center gap-2 group min-h-[48px]"
                 >
                   EXPLORE OUR FLEET{" "}
                   <ArrowRight
