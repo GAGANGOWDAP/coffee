@@ -301,8 +301,8 @@ export default function DestinationDetailPage() {
         {/* RIGHT SIDEBAR (4 cols on desktop) */}
         <div className="lg:col-span-4 space-y-8">
           
-          {/* STICKY CAB RECOMMENDATION SIDEBAR CARD */}
-          <div className="sticky top-24">
+          {/* CAB RECOMMENDATION SIDEBAR CARD */}
+          <div>
             <CabRecommendation destination={destination} />
           </div>
 
