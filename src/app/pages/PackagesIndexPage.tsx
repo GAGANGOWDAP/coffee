@@ -144,7 +144,7 @@ export default function PackagesIndexPage() {
     sortBy !== "default";
 
   return (
-    <div className="bg-[#F5EBDD] text-[#4B3832] min-h-screen overflow-x-hidden">
+    <div className="bg-[#F5EBDD] text-[#4B3832] min-h-screen overflow-x-clip">
       <SEO
         title="Karnataka Tour Packages from Bangalore | Weekend & Family Trips | Coffee Cabs"
         description="Book Karnataka tour packages from Bangalore with Coffee Cabs. Explore Bangalore weekend trip packages and family trip packages from Bangalore with private chauffeurs."

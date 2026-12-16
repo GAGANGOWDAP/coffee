@@ -130,29 +130,12 @@ export default function HomePage() {
           "-=0.4"
         );
 
-      // Subtle scroll-reveal that never leaves hash-targeted sections invisible
-      if (!window.location.hash) {
-        gsap.utils
-          .toArray<HTMLElement>(".gsap-section-reveal")
-          .forEach((section) => {
-            gsap.from(section, {
-              y: 28,
-              duration: 0.65,
-              ease: "power2.out",
-              scrollTrigger: {
-                trigger: section,
-                start: "top 88%",
-                once: true,
-              },
-            });
-          });
-      }
     },
     { scope: homeRef }
   );
 
   return (
-    <div ref={homeRef} className="bg-[#FFFDF7] text-[#4B3832] overflow-x-hidden">
+    <div ref={homeRef} className="bg-[#FFFDF7] text-[#4B3832] overflow-x-clip">
       <SEO
         title="Bangalore Outstation Cabs & Taxi Service | Coffee Cabs"
         description="Book reliable Bangalore outstation cabs with Coffee Cabs. Explore Karnataka, Coorg, Mysore, Chikmagalur and more with comfortable cars, experienced drivers and flexible travel packages."

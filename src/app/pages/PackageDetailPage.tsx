@@ -99,7 +99,7 @@ export default function PackageDetailPage() {
   };
 
   return (
-    <article className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen overflow-x-hidden">
+    <article className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen overflow-x-clip">
       <SEO
         title={`${pkg.title} (${pkg.duration}) Tour Package`}
         description={`Book ${pkg.title}. Route: ${pkg.route}. Duration: ${pkg.duration}. Rent Toyota Innova Crysta, Force Urbania or Tempo Traveller with Coffee Cabs.`}
