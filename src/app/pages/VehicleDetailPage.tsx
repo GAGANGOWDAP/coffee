@@ -64,7 +64,7 @@ export default function VehicleDetailPage() {
     <div className="pt-20 bg-[#FFFDF7] text-[#4B3832] min-h-screen">
       <SEO
         title={`${vehicle.name} (${vehicle.seatingCapacity}) Rental & Outstation Cabs`}
-        description={`Rent ${vehicle.name}. Seating capacity: ${vehicle.seatingCapacity}. Luggage: ${vehicle.luggageCapacity}. Outstation rate: ${vehicle.perKmRate}. Professional chauffeurs with Coffee Cabs.`}
+        description={`Rent ${vehicle.name}. Seating capacity: ${vehicle.seatingCapacity}. Luggage: ${vehicle.luggageCapacity}. Outstation rate: ₹${vehicle.pricePerKm}/km. Professional chauffeurs with Coffee Cabs.`}
         canonicalUrl={`https://gagangowdap.github.io/coffee/fleet/${vehicle.slug}`}
         ogImage={vehicle.image}
         schemaJson={getVehicleDetailSchema(vehicle)}
@@ -124,10 +124,6 @@ export default function VehicleDetailPage() {
                     </button>
                   </>
                 )}
-
-                <div className="absolute top-4 left-4 bg-[#6F4E37] text-[#FFFDF7] text-[11px] font-extrabold px-3.5 py-1.5 rounded-full border border-[#6F4E37] uppercase tracking-widest shadow-sm">
-                  {vehicle.company} · {vehicle.category}
-                </div>
               </div>
 
               {/* Thumbnail strip */}

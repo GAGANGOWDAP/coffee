@@ -62,9 +62,9 @@ export default function DestinationDetailPage() {
   // Geographic Nearby Destinations vs Category Related Destinations
   const nearbyDestinations = DESTINATIONS.filter(
     (d) =>
-      (destination.nearby_destinations?.includes(d.id) ||
-        destination.nearbyAttractions?.includes(d.name) ||
-        (d.region === destination.region && d.id !== destination.id))
+    (destination.nearby_destinations?.includes(d.id) ||
+      destination.nearbyAttractions?.includes(d.name) ||
+      (d.region === destination.region && d.id !== destination.id))
   ).slice(0, 3);
 
   const relatedDestinations = DESTINATIONS.filter(
@@ -210,10 +210,10 @@ export default function DestinationDetailPage() {
 
       {/* ── 2. MAIN CONTENT LAYOUT ── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
-        
+
         {/* LEFT MAIN COLUMN (8 cols on desktop) */}
         <div className="lg:col-span-8 space-y-10">
-          
+
           {/* QUICK FACTS */}
           <DestinationQuickFacts destination={destination} />
 
@@ -300,7 +300,7 @@ export default function DestinationDetailPage() {
 
         {/* RIGHT SIDEBAR (4 cols on desktop) */}
         <div className="lg:col-span-4 space-y-8">
-          
+
           {/* CAB RECOMMENDATION SIDEBAR CARD */}
           <div>
             <CabRecommendation destination={destination} />

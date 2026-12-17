@@ -23,6 +23,11 @@ export interface Destination {
   twoDayItinerary: string;
   relatedDestinations: string[];
   relatedPackages: string[];
+  nearby_destinations?: string[];
+  seo_title?: string;
+  meta_description?: string;
+  canonical_url?: string;
+  short_intro?: string;
   relatedRoutes: string[];
   faqs: { question: string; answer: string }[];
   heroImage?: string;
