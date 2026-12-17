@@ -98,7 +98,7 @@ export default function VehicleDetailPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-8">
           <div className="grid lg:grid-cols-2 gap-10 items-start">
             {/* Left: Image Gallery */}
-            <div>
+            <div className="min-w-0">
               <div className="relative aspect-[16/10] w-full bg-[#FFFDF7] rounded-3xl overflow-hidden border border-[#DCC7AA] shadow-md">
                 <img
                   src={vehicle.images[currentImgIndex] || vehicle.image}
@@ -147,7 +147,7 @@ export default function VehicleDetailPage() {
             </div>
 
             {/* Right: Vehicle Overview Header */}
-            <div>
+            <div className="min-w-0">
               <div className="inline-block text-[11px] uppercase tracking-widest text-[#6F4E37] font-extrabold mb-3 bg-[#FFFDF7] border border-[#DCC7AA] px-3.5 py-1 rounded-full">
                 {vehicle.category}
               </div>
@@ -161,7 +161,7 @@ export default function VehicleDetailPage() {
               </p>
 
               {/* Quick Specs Grid */}
-              <div className="grid grid-cols-2 gap-3 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
                 <div className="bg-[#FFFDF7] p-4 rounded-2xl border border-[#DCC7AA] flex items-center gap-3 shadow-sm">
                   <div className="w-10 h-10 rounded-xl bg-[#F5E6CA] text-[#6F4E37] flex items-center justify-center shrink-0 border border-[#DCC7AA]">
                     <Users size={18} />
